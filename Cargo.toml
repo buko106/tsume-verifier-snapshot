@@ -1,0 +1,11 @@
+[package]
+name = "tsume_verifier"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[dependencies]
+encoding_rs = "0.8.44"
+rayon = "1.12.0"
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = { version = "1.0.157", features = ["preserve_order"] }

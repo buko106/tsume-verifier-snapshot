@@ -1,0 +1,5 @@
+title 将棋図巧 第9番 伊藤看寿 31手(Open Tsume zukou-009, CC0)
+sfen 1gn2+r1n1/1s1knPg2/+R1L1s1+BS1/1s1+B1N3/4P+pP2/9/9/9/9 b P2g3l13p
+defender_hand rest
+moves 4d5b+ 4a5b 9c8b 8a8b N*7d 6b6a P*6b 5b6b S*7b 6a5b 7d6b+ 5c6b 7b6c+ 7a6c 6d5c 6b5c R*5a 5b6b 5a7a+ 6b5b
+moves 7a5a 5b5a 4b4a+ 5a4a 2c3b 4a5b 3b4c+ 5b6b 3c5a 6b5a G*5b

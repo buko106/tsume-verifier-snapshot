@@ -1,0 +1,5 @@
+title 将棋図巧 第88番 伊藤看寿 35手(Open Tsume zukou-088, CC0)
+sfen 4gn1Sk/4pP1pB/9/4+PN1GG/4B+p1rr/9/9/9/9 b N2Pg3sn4l11p
+defender_hand rest
+moves N*2c 2b2c 4d3b+ 4e5e 3b2b 1a2b 1d2c 2b1a 2c2b 1a2b 1b2c+ 2b2a P*2b 2a1a P*1b 1e1b 2c1b 1a1b R*1c 1b2b
+moves 1c2c 2b3a 4b4a+ 3a4a N*3c 4a3b 2c2a+ 3b4b 3c4a+ 5a4a P*4c 4b5a 2a4a 5a6b G*6c

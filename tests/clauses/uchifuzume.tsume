@@ -1,0 +1,8 @@
+# 条文: 打ち歩詰めは禁止
+# 1b への歩打ちで詰むが、打ち歩詰めなので指せない(合法手でない)。
+# 期待: lean-1 不完全 / lean-2 不完全 / rust 不完全
+# rust に含む: 本手順の P*1b は合法な王手でない
+title 打ち歩詰めは禁止
+sfen 7lk/9/7G1/9/9/9/9/9/9 b P2r2b3g4s4n3l17p
+defender_hand sfen
+moves P*1b

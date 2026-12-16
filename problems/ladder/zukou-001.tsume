@@ -1,0 +1,7 @@
+title 将棋図巧 第1番 伊藤看寿 69手(Open Tsume zukou-001, CC0)
+sfen 1pG1B4/Gs+P6/pP7/n1ls5/3k5/nL4+r1b/1+p1p+R4/1S7/2N6 b SP2gn2l11p
+defender_hand rest
+moves S*5d 6e7e 7i8g 7e8f 5g6f 3f6f 5a9e+ 8f7f P*7g 6f7g 9e7g 7f8e R*1e R*2e 1e2e 1f2e 7g9e 8e7f R*2f R*3f
+moves 2f3f 2e3f 9e7g 7f8e R*3e R*4e 3e4e 3f4e 7g9e 8e7f R*4f R*5f 4f5f 4e5f 9e7g 7f8e R*8d 8e8d 7g9e 8d8c
+moves 9b8b 8a8b 8g7e 7d7e P*8d 8c9b S*8a 9b9a 7b8b 9a8b 7a7b 8b9a P*9b 5f9b 8a9b+ 9a9b B*7d 9b9a 7b8b 9a8b
+moves 8d8c+ 8b7a 9e6b 7a6b 5d6c+ 6b6a 8c7b 6a5a 6c5b

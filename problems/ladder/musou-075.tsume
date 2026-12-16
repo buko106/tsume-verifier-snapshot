@@ -1,0 +1,15 @@
+title 象戯作物（俗称：将棋無双） 第75番 三代伊藤宗看 225手(Open Tsume musou-075, CC0)
+sfen 1pg2p1l1/3gG1n2/6S2/1Sbp5/2p2s2L/1l2P1+p2/LR4+R2/k6P1/2+p+s1G1+p1 b B6P3n3p
+defender_hand rest
+moves P*9i 9h9i B*8h 9i8i 8h4d 8i9h 3g4h 9h8g 4h8h 8g7f 8h7g 7f6e 7g6f 6e5d 5b5c 6b5c 6f5e 5d4c 5e5c 4c3d
+moves 3c2d+ 2a2d G*3e 3f3e 5c3c 3d2e 3c3e 2e1f P*1g 1f1g 3e3g 1g1f 3g1g 1f2e 1g2f 2e3d 2f3e 3d4c 3e3c 4c5d
+moves 3c5c 5d6e 5c5e 6e7f 5e6f 7f8g 6f7g 8g9h P*9i 9h9i 7g7i 9i9h 7i9i 9h8g 9i8h 8g7f 8h7g 7f6e 7g6f 6e5d
+moves 6f5e 5d4c 5e5c 4c3d 5c3c 3d2e 3c3e 2e1f P*1g 1f1g 3e3g 1g1f 3g1g 1f2e 1g2f 2e3d 2f3e 3d4c 3e3c 4c5d
+moves 3c5c 5d6e 5c5e 6e7f 5e6f 7f8g 6f6g N*7g 6g7g 8g9h P*9i 9h9i 7g7i 9i9h 7i9i 9h8g 9i8h 8g7f 8h7g 7f6e
+moves 7g6f 6e5d 6f5e 5d4c 5e5c 4c3d 5c3c 3d2e 3c3e 2e1f P*1g 1f1g 3e3g 1g1f 3g1g 1f2e 1g2f 2e3d 2f3e 3d4c
+moves 3e3c 4c5d 3c5c 5d6e 5c5e 6e7f 5e6f 7f8g 6f6g N*7g 6g7g 8g9h P*9i 9h9i 7g7i 9i9h 7i9i 9h8g 9i8h 8g7f
+moves 8h7g 7f6e 7g6f 6e5d 6f5e 5d4c 5e5c 4c3d 5c3c 3d2e 3c3e 2e1f P*1g 1f1g 3e3g 1g1f 3g1g 1f2e 1g2f 2e3d
+moves 2f3e 3d4c 3e3c 4c5d 3c5c 5d6e 5c5e 6e7f 5e7e 7f8g N*7i 6i7i 7e7g 8g9h P*9i 9h8i 7g8f 8i7h 8f8h 7h6g
+moves 4i5h 6g5f 8h8f 5f6e 8f6f 6e5d 6f5e 5d4c 5e5c 4c3d 5c3c 3d2e 3c3e 2e1f L*1h N*1g 1h1g 1f1g 3e3g 1g1f
+moves 3g1g 1f2e 1g2f 2e3d 2f3e 3d4c 3e3c 4c5b 4d5c+ 5b5a N*4c 5a6a N*7c 6a7b 5c7a 7b7a 7c6a+ 7a7b G*7c 7b6a
+moves 4c5a+ 6a7a 7c7b 7a7b 3c7c

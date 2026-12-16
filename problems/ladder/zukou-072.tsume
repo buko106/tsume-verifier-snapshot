@@ -1,0 +1,5 @@
+title 将棋図巧 第72番 伊藤看寿 33手(Open Tsume zukou-072, CC0)
+sfen 9/9/9/1n3+Ll2/3S3+P1/+b1+B2+P2+L/N1+RpPn3/1S+r3Sp1/4kS1N1 b 4Gl13p
+defender_hand rest
+moves 4i4h 7h4h 7g7i S*6i G*5h 4h5h 7i6h 5i6h 7f7g 6h5g 4f4g 5h4g G*4h 5g4h G*3i 4h3i 7g6f 3i3h G*3i 3h2g
+moves 1f1g 2g3f 1g2f 3f4f N*3h 3d3h+ 4d4e 4f4e 2e3e 4e4f 3e3f 4g3f 6f5f

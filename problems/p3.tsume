@@ -1,0 +1,4 @@
+title 3手詰(動作確認用の自作)
+sfen 7kl/9/6P2/9/9/9/9/9/9 b GS
+defender_hand rest
+moves S*3b 2a1b G*2c

@@ -1,0 +1,17 @@
+title 将棋図巧 第83番 伊藤看寿 261手(Open Tsume zukou-083, CC0)
+sfen 1+P2p1p2/n2g1G1pp/3pB2Rn/2P1k1+r2/5l2B/3G2N2/N8/7S1/9 b Pg3s3l10p
+defender_hand rest
+moves 2c4c+ 3d4c P*5e 5d5c 4b4c 5c4c R*4b 4c3d 4b4d+ 3d2e 4d2d 2e3f 2d2f 3f4g 2f3g 4g5h 3g6g 5h4i 6g6i 4i3h
+moves 6i3i 3h4g 3i4h 4g3f 4h3g 3f2e 3g2f 2e3d 2f2d 3d4c 2d3c 4c5b 3c4b 5b6a 4b5a 6a7b 5a7a 7b8c 7a8b 8c7d
+moves 8b8e 7d7c P*7d 7c7b 8e8b 7b6a 8b7a 6a5b 7a5a 5b4c 5a4b 4c3d 4b3c 3d2e 3c2d 2e3f 2d2f 3f4g 2f3g 4g5h
+moves 3g6g 5h4i 6g6i 4i3h 6i3i 3h4g 3i4h 4g3f 4h3g 3f2e 3g2f 2e3d 2f2d 3d4c 2d3c 4c5b 3c4b 5b6a 4b3a 6a7b
+moves 3a7a 7b8c 7a8b 8c7d 8b8e 7d7c P*7d 7c7b 8e8b 7b6a 8b7a 6a5b 7a5a 5b4c 5a4b 4c3d 4b3c 3d2e 3c2d 2e3f
+moves 2d2f 3f4g 2f3g 4g5h 3g6g 5h4i 6g6i 4i3h 6i3i 3h4g 3i4h 4g3f 4h3g 3f2e 3g2f 2e3d 2f2d 3d4c 2d3c 4c5b
+moves 3c2b 5b6a 2b3a 6a7b 3a7a 7b8c 7a8b 8c7d 8b8e 7d7c P*7d 7c7b 8e8b 7b6a 8b7a 6a5b 7a5a 5b4c 5a4b 4c3d
+moves 4b3c 3d2e 3c2d 2e3f 2d2f 3f4g 2f3g 4g5h 3g6g 5h4i 6g6i 4i3h 6i3i 3h4g 3i4h 4g3f 4h3g 3f2e 3g2f 2e3d
+moves 2f2d 3d4c 2d2c 4c5b 2c1b 5b6a 1b2a 6a7b 2a7a 7b8c 7a8b 8c7d 8b8e 7d7c P*7d 7c7b 8e8b 7b6a 8b7a 6a5b
+moves 7a5a 5b4c 5a4b 4c3d 4b3c 3d2e 3c2d 2e3f 2d2f 3f4g 2f3g 4g5h 3g6g 5h4i 6g6i 4i3h 6i3i 3h4g 3i4h 4g3f
+moves 4h3g 3f2e 3g2f 2e3d 2f2d 3d4c 2d1c 4c5b 1c2b 5b6a 2b3a 6a7b 3a7a 7b8c 7a8b 8c7d 8b8e 7d7c N*6e 7c7b
+moves 8e8b 7b6a 8b7a 6a5b 7a5a 5b4c 5a4b 4c3d 4b3c 3d2e 3c2d 2e3f 2d2f 3f4g 2f2g 4g5h 2g6g 5h4i 6g6i 4i3h
+moves 6i3i 3h4g 3i4h 4g3f 4h3g 3f2e 3g2f 2e3d 2f2d 3d4c 2d2c 4c5b 6e5c+ 5b6a 5c6b 6a6b 1e5a+ 6b5a 2c5c 5a6a
+moves G*6b

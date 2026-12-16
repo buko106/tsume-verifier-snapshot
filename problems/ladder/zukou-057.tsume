@@ -1,0 +1,7 @@
+title 将棋図巧 第57番 伊藤看寿 65手(Open Tsume zukou-057, CC0)
+sfen 9/9/ls7/9/5S2+R/p1S2p3/+lNpPp1+BP1/3k2+pSg/2P2B2R b G2P2g3n2l8p
+defender_hand rest
+moves G*6i 6h6i 4i5h 6i5h 3g5i 5h4g P*4h 3h4h 5i4h 4g4h 2h3i 4h4i 3i3h 4i4h 3h4i 4h5i 4i4h 5i5h 4h5i 5h6i
+moves 5i5h 6i6h 5h6i 6h7i 6i6h 7i7h 6h7i 7h8i 7i7h 8i8h 7h8i 8h9i 8i8h 9i8h 1e1h 7g7h+ G*8i 8h7g 1h7h 7g8f
+moves 7f7e 8f8e 7e8f 8e8f 7h7e 8f8g P*8h 9g8h 8i8h 8g8h L*8i 8h9i 8i8c+ S*8i 1i8i 9i8i S*9h 8i8h P*8i 8h9i
+moves S*8h 9i9h P*9i 9h8i 7e7i

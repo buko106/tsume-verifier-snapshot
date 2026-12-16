@@ -1,0 +1,5 @@
+title 将棋図巧 第42番 伊藤看寿 27手(Open Tsume zukou-042, CC0)
+sfen 9/5Bl1G/4+P1n2/6r1S/3G+p2n1/6kP1/4L1B1p/4s1+R2/9 b 3P2g2s2n2l11p
+defender_hand rest
+moves 1d2e 3c2e N*2h 3f4e P*4f 5e4f 6e5e 4e3e P*3f 4f3f 3g4f 3e2f P*2g 3f2g 4f3e 3d3e 3h3e 3b3e 4b1e+ 2f1e
+moves R*1f 1e2d 1f1c+ 2d3d 5e4d 3d4d 1c4c

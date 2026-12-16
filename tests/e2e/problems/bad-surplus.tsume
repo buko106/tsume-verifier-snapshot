@@ -1,0 +1,4 @@
+title 誤り: 詰め上がりで攻方の銀が余る(3手詰の持駒に銀を1枚足したもの)
+sfen 7kl/9/6P2/9/9/9/9/9/9 b G2S
+defender_hand rest
+moves S*3b 2a1b G*2c

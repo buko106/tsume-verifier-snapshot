@@ -1,0 +1,8 @@
+# 条文: 攻方の別の王手で同手数に詰めば余詰
+# 3手詰。初手 G*2c からも 1b2a 2c2b の同じ3手で詰み、本手順の局面に合流しない。
+# 期待: lean-1 不完全 / lean-2 不完全 / rust 不完全
+# rust に含む: 1 手目: 余詰: G*2c
+title 攻方の別の王手で同手数に詰めば余詰
+sfen 7R1/8k/9/9/9/9/9/9/9 b GSr2b3g3s4n4l18p
+defender_hand sfen
+moves S*2c 1b2a G*2b

@@ -1,0 +1,5 @@
+title 将棋図巧 第4番 伊藤看寿 39手(Open Tsume zukou-004, CC0)
+sfen 6S+Pl/5s3/4L2l1/5gkBr/4pn3/5Gp2/9/6N2/7+R+n b BN2g2sl15p
+defender_hand rest
+moves 4f3e 4d3e N*4f 3d4d 2d3e 4d3e B*1g P*2f 1g2f 3e2d 2f1e 2d3e 1e2d 1d2d 2i2e 3e2e G*2f 2e1d P*1e 1d1c
+moves 3a2b 1c1b 2b1a+ 1b1c L*1d 2d1d 1e1d 1c1d R*1e 1d2d 2f2e 2d3c 2e3d 3c3b 1e1b+ 3b4a 2a3a 4b3a 1b5b

@@ -1,0 +1,4 @@
+title 誤り: 初手が王手でない
+sfen 7kl/9/6P2/9/9/9/9/9/9 b GS
+defender_hand rest
+moves G*5e

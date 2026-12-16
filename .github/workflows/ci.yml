@@ -1,0 +1,107 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  rust:
+    name: Rust(単体・結合テストと E2E の前半)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: cargo test --release
+        run: cargo test --release
+      - name: cargo build --release
+        run: cargo build --release
+      - name: "E2E: verify → check-cert、誤りと改ざんした証拠が落ちること"
+        run: ci/e2e.sh rust e2e-out
+      - name: "規約の条文ごとの正例・負例: Rust の判定が期待どおりで、Lean の定理と局面が一致すること"
+        run: |
+          ci/clauses.sh sync
+          ci/clauses.sh rust
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: e2e-certs
+          path: e2e-out/
+          if-no-files-found: error
+
+  lean:
+    name: Lean(ビルド・等価性・公理と E2E の後半)
+    needs: rust
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: e2e-certs
+          path: e2e-out/
+      - name: elan を入れる(版は lean/lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.elan
+            lean/.lake
+          key: lean-${{ hashFiles('lean/lean-toolchain') }}-${{ hashFiles('lean/**/*.lean', 'lean/lakefile.toml', 'lean/certs/**') }}
+          restore-keys: lean-${{ hashFiles('lean/lean-toolchain') }}-
+      - name: 3手詰の定理を、いまの Rust が出した証拠で証明し直す
+        run: |
+          if cmp -s e2e-out/p3.cert.json lean/certs/p3.json; then
+            echo "lean/certs/p3.json はいまの Rust の出力と同じ"
+          else
+            echo "::warning file=lean/certs/p3.json::いまの Rust の出力と違う。この CI では新しい証拠で p3_complete を証明する。通ったら lean/certs/p3.json を更新してよい"
+            cp e2e-out/p3.cert.json lean/certs/p3.json
+          fi
+      - name: "lake build(仕様・チェッカー・健全性・@[csimp] の等価性・ルールの試験・p3_complete・条文ごとの正例と負例)"
+        working-directory: lean
+        run: lake build
+      - name: 公理の検査(checkCert_sound と @[csimp] の等式は標準の3つだけ、sorry なし)
+        working-directory: lean
+        run: lake env lean ../ci/Axioms.lean
+      - name: perft の深い値(初期局面 4 手・祭り局面 3 手)を Rust と同じ値で確かめる
+        working-directory: lean
+        run: |
+          set -e
+          T=.lake/build/bin/tsume-check
+          test "$($T perft 4 lnsgkgsnl/1r5b1/ppppppppp/9/9/9/PPPPPPPPP/1B5R1/LNSGKGSNL b -)" = 719731
+          test "$($T perft 3 l6nl/5+P1gk/2np1S3/p1p4Pp/3P2Sp1/1PPb2P1P/P5GS1/R8/LN4bKL w RGgsn5p)" = 4809015
+      - name: "E2E: Lean の tsume-check で証拠を検査し、改ざんした証拠が落ちること"
+        run: ci/e2e.sh lean e2e-out
+
+  spec-mutants:
+    name: 仕様の変異テスト(Spec.lean の条文を1つずつ壊し、正例・負例のどれかが落ちること)
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: elan を入れる(版は lean/lean-toolchain)
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.elan
+            lean/.lake
+          key: lean-mutants-${{ hashFiles('lean/lean-toolchain') }}-${{ hashFiles('lean/**/*.lean', 'lean/lakefile.toml') }}
+          restore-keys: lean-mutants-${{ hashFiles('lean/lean-toolchain') }}-
+      - name: Clauses.lean までをビルド(変異のたびに作り直すのは Spec・Decide・Clauses だけ)
+        working-directory: lean
+        run: lake build TsumeLean.Examples.Clauses
+      - name: 変異テスト
+        shell: bash  # pipefail を有効にする(tee で終了コードを失わないように)
+        run: python3 ci/spec-mutants.py | tee -a "$GITHUB_STEP_SUMMARY"

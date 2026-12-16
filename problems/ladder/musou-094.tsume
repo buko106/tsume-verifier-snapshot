@@ -1,0 +1,6 @@
+title 象戯作物（俗称：将棋無双） 第94番 三代伊藤宗看 59手(Open Tsume musou-094, CC0)
+sfen n2pk1Ss1/L1p2g1P1/1psPbR3/lP1N2P1b/3s1+p1lP/2+n6/4r1+l2/7p1/9 b 3GN8p
+defender_hand rest
+moves G*4a 4b4a 3a4b+ 4a4b G*4a 5a4a G*5b 4a3a 5b4b 5c4b 2b2a+ 3a4a 2a3a 4a3a S*2b 3a2b 4c4b+ P*3b B*3c 2b2c
+moves G*2d 2c1b 3c2b+ 1b2b 3d3c+ 2b1b 2d2c 1d2c N*2d 1b1c 3c2c 1c2c 4b3b 2c2d B*4b P*3c 3b3c 2d1e 3c3g S*2d
+moves P*1f 1e1d 4b2d+ 1d2d S*1e 2d1c 1e1d 1c1d 3g3d 1d1c L*1d 1c2b P*2c 2b2a 1d1a+ 2a1a 3d3a 1a1b 3a2b

@@ -1,0 +1,7 @@
+# 条文: 有効合で延びる応手があれば不可
+# 2手目に 2b へ合駒をすると、取っても2手では詰まない(有効合)。
+# 期待: lean-1 不完全 / lean-2 不完全 / rust skip
+title 有効合で延びる応手があれば不可
+sfen 8k/8B/8n/9/9/9/9/9/9 b BG2r3g4s3n4l18p
+defender_hand sfen
+moves B*3c 1a1b G*2b

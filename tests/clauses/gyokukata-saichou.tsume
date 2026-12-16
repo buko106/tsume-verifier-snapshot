@@ -1,0 +1,8 @@
+# 条文: 玉方最長(短く詰む応手があってもよい)
+# 5手詰。2手目 2a1a は 1c1b+ で1手で詰む(短い)。
+# 期待: lean-1 完全 / lean-2 完全 / rust 完全
+# rust に含む: 完全(証拠あり)
+title 玉方最長(短く詰む応手があってもよい)
+sfen 7k1/9/7+BP/9/8R/9/9/9/9 b Nrb4g4s3n4l17p
+defender_hand sfen
+moves N*3c 2a3a 3c4a+ 3a2a 1c1b+

@@ -1,0 +1,8 @@
+# 条文: 玉方最長(本手順の応手より長く逃れる応手があれば不可)
+# gyokukata-saichou の2手目を短い 2a1a に変えた3手の手順。2a3a なら本手順の残り1手より長くかかる。
+# 期待: lean-1 不完全 / lean-2 不完全 / rust 不完全
+# rust に含む: 2 手目: 玉方の 2a3a で本手順より長い
+title 玉方最長(本手順の応手より長く逃れる応手があれば不可)
+sfen 7k1/9/7+BP/9/8R/9/9/9/9 b Nrb4g4s3n4l17p
+defender_hand sfen
+moves N*3c 2a1a 1c1b+

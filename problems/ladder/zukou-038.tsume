@@ -1,0 +1,5 @@
+title 将棋図巧 第38番 伊藤看寿 29手(Open Tsume zukou-038, CC0)
+sfen 3p2p2/3Rl1n1P/8n/4+p2+R1/4Pks2/6lN1/2N1bPS2/9/9 b BP4g2s2l11p
+defender_hand rest
+moves B*2c 4e5e 3g4f 3e4f 2d3e 4f3e P*5f 5e4d 2c3d+ 4d5c 3d5b 5c4d L*4e 5d4e 6b6d+ 4d3c 6d3d 3c2b 3d2c 2b2c
+moves 5b3d 2c2b 2f1d 2b2a 1b1a+ 2a1a 3d3c 1a1b 3c2b

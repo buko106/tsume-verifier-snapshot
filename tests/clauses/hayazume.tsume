@@ -1,0 +1,8 @@
+# 条文: 攻方最短(本手順より短い詰みは余詰)
+# kihon に攻方の桂 3d を足したもの。初手 G*2b で1手で詰む(早詰)。初手 S*2b からも 2a1b G*1c と同じ3手で詰む。
+# 期待: lean-1 不完全 / lean-2 不完全 / rust 不完全
+# rust に含む: 1 手目: 余詰: G*2b
+title 攻方最短(本手順より短い詰みは余詰)
+sfen 7kl/9/6P2/6N2/9/9/9/9/9 b GS2r2b3g3s3n3l17p
+defender_hand sfen
+moves S*3b 2a1b G*2c

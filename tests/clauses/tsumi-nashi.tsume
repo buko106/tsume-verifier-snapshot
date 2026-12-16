@@ -1,0 +1,8 @@
+# 条文: 最後の局面は詰み
+# kihon の3手目を 1c に変えたもの。王手だが詰んでいない。
+# 期待: lean-1 不完全 / lean-2 不完全 / rust 不完全
+# rust に含む: 3 手目: 本手順の最後が詰みになっていない
+title 最後の局面は詰み
+sfen 7kl/9/6P2/9/9/9/9/9/9 b GS2r2b3g3s4n3l17p
+defender_hand sfen
+moves S*3b 2a1b G*1c

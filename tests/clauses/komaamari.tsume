@@ -1,0 +1,8 @@
+# 条文: 詰め上がりで攻方の持駒は 0(駒余りなし)
+# kihon の攻方持駒に銀を1枚足したもの。詰むが銀が余る。
+# 期待: lean-1 不完全 / lean-2 不完全 / rust 不完全
+# rust に含む: 詰め上がりで攻方に駒が余る
+title 詰め上がりで攻方の持駒は 0(駒余りなし)
+sfen 7kl/9/6P2/9/9/9/9/9/9 b G2S2r2b3g2s4n3l17p
+defender_hand sfen
+moves S*3b 2a1b G*2c

@@ -1,0 +1,8 @@
+# 条文: 最終手余詰(lean-2 だけ許す)
+# 3手詰。3手目は 3a2b+ でも詰む。lean-1 では余詰、lean-2(Rust の poc-2)では許す。
+# 期待: lean-1 不完全 / lean-2 完全 / rust 完全
+# rust に含む: 3 手目: 最終手余詰: 3a2b+
+title 最終手余詰(lean-2 だけ許す)
+sfen 6B2/8k/9/9/9/9/9/9/9 b G2rb3g4s4n4l18p
+defender_hand sfen
+moves G*1c 1b2a 1c2b

@@ -1,0 +1,13 @@
+# 「寿」の証拠を Lean のチェッカーで検査した記録(2026-12-15、クラウド 4 コア・1 スレッドで実行)
+
+証拠: claude/kotobuki-dfpn-nomate(31368e8)の verify で作り直したもの(tsume-cert/1、129,021,516 バイト、verify 1156 秒)
+
+$ lean/.lake/build/bin/tsume-check check kotobuki.cert.json
+初期局面: g3p3+r/3lPG3/1s4ppp/1l1B4P/L2b1kPl1/3+p3+R+p/3+p2+s1S/+NP+p1gS3/1g+p2P3 b 4P3n
+本手順: 611 手, 詰みの証明ノード 11637, 別の王手 1749, 別の応手 119
+OK: IsCompleteTsume が成り立つ(611 手詰、規約 lean-1)
+real 16m10s, 最大メモリ 3.5GB
+
+参考: Rust の check-cert は同じ証拠で 25 秒(別の王手 1749 個、不詰の証拠 1,551,456 局面、攻方最短 5、手順前後 4)。
+
+ルール仕様の突き合わせ(寿の初形で perft 4): Lean 61,433,270(2分10秒)、Rust 61,433,270(6.1秒)で一致。

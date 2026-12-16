@@ -1,0 +1,6 @@
+title 将棋図巧 第11番 伊藤看寿 49手(Open Tsume zukou-011, CC0)
+sfen r+b2n4/1Pk1p4/pp1sG4/N1+s1+p4/2P1+R4/+pB1LN4/9/9/9 b SN3gs3l11p
+defender_hand rest
+moves 6f6c+ 5a6c S*6a 7b6a N*7c 7d7c S*6b 6a7b 6b7c+ 7b7c 7e7d 7c7d S*8e 7d7c 5e6d 5d6d 8f6d 7c7b 6d7c+ 7b7c
+moves P*7d 7c7b 5f6d 7b7a 8b8a+ 7a8a B*7b 8a7a 9d8b+ 7a8b 7d7c+ 8b7c 5c6c 7c8b N*7d 8b9b 7b8c+ 9b8c P*8d 8c9b
+moves 7d8b+ 9b8b 6d7b+ 8b9b 8d8c+ 9b8c 6c7c 8c9b 7b8b

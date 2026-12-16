@@ -1,0 +1,10 @@
+name = "tsume-lean"
+version = "0.1.0"
+defaultTargets = ["TsumeLean", "tsume-check"]
+
+[[lean_lib]]
+name = "TsumeLean"
+
+[[lean_exe]]
+name = "tsume-check"
+root = "Main"

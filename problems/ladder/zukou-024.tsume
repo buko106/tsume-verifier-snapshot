@@ -1,0 +1,6 @@
+title 将棋図巧 第24番 伊藤看寿 43手(Open Tsume zukou-024, CC0)
+sfen 3gR1S2/5g1p1/3R2pNN/4Skg2/6+n+B1/3+bs4/3+p5/5s3/7P1 b G2Pn4l12p
+defender_hand rest
+moves G*4e 5f4e 5d4e 4d4e P*4f 3e4f S*5d 4e4d P*4e 4f4e 5d4c+ 4b4c 6c4c+ 4d4c G*5c 4c3b 5c4b 3b2c 3a2b+ 2c2b
+moves 5a2a 2b1c P*1d 1c1b 2e3d 3c3d 1d1c+ 1b1c G*2c 1c1d 2c2d 1d1e 2d2e 1e1f 2e2f 1f1g 2f2g 1g1h 2g2h 1h1i
+moves 2h1h 1i1h 2a2h+

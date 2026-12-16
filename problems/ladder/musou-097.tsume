@@ -1,0 +1,6 @@
+title 象戯作物（俗称：将棋無双） 第97番 三代伊藤宗看 51手(Open Tsume musou-097, CC0)
+sfen ln1p+b1l2/1k7/p1n2Rn+P1/2p1s4/5p3/3G5/1G1P5/1p7/5R3 b BSN2P2g2s2l9p
+defender_hand rest
+moves P*8c 8b7a P*7b 7a7b N*8d 7b8c B*7b 8c8d S*8e 8d8e 4i4e 8e8d 4e8e 7c8e 4c8c 8d9d 8c3c 9d8d 3c8c 8d9d
+moves 8c6c+ 9d8d 7b8c+ 8d9e 8c9d 9e9d N*8f 9d8d 6f7e 7d7e 6c5d 8d7c 5d7d 7c6b S*6c 6b5c 7d5d 5c4b P*4c 4b4a
+moves 5d5a 4a5a B*4b 5a4a 4b3a+ 4a3a L*3c 3a4a 3c3b+ 4a5a 3b4b

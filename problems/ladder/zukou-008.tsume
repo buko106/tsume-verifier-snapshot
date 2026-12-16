@@ -1,0 +1,6 @@
+title 将棋図巧 第8番 伊藤看寿 41手(Open Tsume zukou-008, CC0)
+sfen 4+bn1g1/5kpPl/2l1b1s2/3+l1N1GP/4G1+P1N/5L3/9/1+r7/R8 b GP3sn13p
+defender_hand rest
+moves P*4c 4b4c 2d3c 3b3c S*5b 5a5b 4d3b+ N*4d 5e4d 5c4d 3e4d 4c3b B*8g 8h8g G*4c 5b4c 4d4c 3b2b N*3d 3c3d
+moves B*7g 8g7g 9i9b+ B*3b 4c3b 2a3b 9b3b 2b3b G*2c 3b3a B*2b 3a2a 2c1b 2a3b L*3c 4a3c 1e2c+ 3b2c 2b1c+ 2c3b
+moves 1c2b

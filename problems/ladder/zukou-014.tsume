@@ -1,0 +1,5 @@
+title 将棋図巧 第14番 伊藤看寿 25手(Open Tsume zukou-014, CC0)
+sfen 5+B1R1/5pP1k/6+b1p/9/4+p1p2/7N1/7+R1/9/9 b S3N4g3s4l13p
+defender_hand rest
+moves 2a2b+ 1b2b 2f3d 2b1b 2g2a 1b2a 3b3a+ 2a1a S*2b 1a1b N*2d 3c2d 2b2a 1b1a 3d2b+ 1a2b 4a3b 2b1a N*2c 2d2c
+moves 2a1b 2c1b N*2c 1b2c 3b2a

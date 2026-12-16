@@ -1,0 +1,4 @@
+title 誤り: 最後の手で詰んでいない
+sfen 7kl/9/6P2/9/9/9/9/9/9 b GS
+defender_hand rest
+moves S*3b 2a1b G*1c
